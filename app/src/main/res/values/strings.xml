@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Tomat Scan</string>
+    <string name="app_subtitle">Faster R-CNN + DenseNet121</string>
+    <string name="logo_desc">Logo aplikasi Tomat Scan</string>
+    <string name="photo_desc">Foto daun tomat yang dianalisis</string>
+    <string name="empty_title">Belum ada foto</string>
+    <string name="empty_hint">Ambil foto atau pilih dari galeri untuk mulai mendeteksi</string>
+    <string name="btn_camera">Ambil foto</string>
+    <string name="btn_gallery">Galeri</string>
+    <string name="loading_model">Memuat model...</string>
+    <string name="confidence">Keyakinan</string>
+    <string name="top_candidates">Kemungkinan teratas</string>
+    <string name="disclaimer">Foto satu daun tomat dengan latar polos dan cahaya cukup. Hasil hanya perkiraan model, bukan pengganti diagnosis ahli pertanian.</string>
+</resources>

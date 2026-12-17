@@ -1,0 +1,19 @@
+{
+  "classes": [
+    "bacterial_spot",
+    "early_blight",
+    "healthy",
+    "late_blight",
+    "leaf_mold",
+    "mosaic_virus",
+    "septoria_spot",
+    "spotted_spider_mites",
+    "target_spot",
+    "yellow_leaf_curl"
+  ],
+  "label_offset": 1,
+  "note": "label model = indeks kelas + 1 (0 = background)",
+  "input": "RGB float 0-1 [3,H,W], normalisasi ada di dalam model",
+  "train_img_size": 512,
+  "show_thr": 0.5
+}

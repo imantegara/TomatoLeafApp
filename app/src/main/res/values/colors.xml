@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Design tokens (terang). Versi gelap: values-night/colors.xml -->
+<resources>
+    <color name="tm_bg">#F6F5FB</color>
+    <color name="tm_surface">#FFFFFF</color>
+    <color name="tm_surface_variant">#E9E7F5</color>
+    <color name="tm_outline">#DAD7EC</color>
+    <color name="tm_text">#1A1830</color>
+    <color name="tm_text_secondary">#5A5878</color>
+
+    <color name="tm_primary">#4F46E5</color>
+    <color name="tm_on_primary">#FFFFFF</color>
+    <color name="tm_primary_container">#E3E0FF</color>
+    <color name="tm_on_primary_container">#241C73</color>
+
+    <!-- Status "Sehat" -->
+    <color name="tm_success">#1E7A3C</color>
+    <color name="tm_success_container">#DDF3E2</color>
+    <color name="tm_on_success_container">#0F4D24</color>
+
+    <color name="tm_danger">#B3261E</color>
+    <color name="tm_danger_container">#FCE4E2</color>
+    <color name="tm_on_danger_container">#7A1712</color>
+
+    <color name="tm_warn">#8A5300</color>
+    <color name="tm_warn_container">#FFEFD2</color>
+    <color name="tm_on_warn_container">#5C3800</color>
+
+    <color name="tm_disabled_bg">#E1DFEE</color>
+    <color name="tm_disabled_fg">#8483A0</color>
+    <color name="tm_track">#E4E2F2</color>
+
+    <color name="tm_ripple_on_primary">#33FFFFFF</color>
+    <color name="tm_ripple_primary">#1F4F46E5</color>
+</resources>

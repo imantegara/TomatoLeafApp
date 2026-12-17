@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tm_bg">#12111C</color>
+    <color name="tm_surface">#1C1B2A</color>
+    <color name="tm_surface_variant">#292840</color>
+    <color name="tm_outline">#3A3955</color>
+    <color name="tm_text">#E8E6F5</color>
+    <color name="tm_text_secondary">#A9A7C4</color>
+
+    <color name="tm_primary">#9E98FF</color>
+    <color name="tm_on_primary">#1B1558</color>
+    <color name="tm_primary_container">#2E2A7A</color>
+    <color name="tm_on_primary_container">#E3E0FF</color>
+
+    <color name="tm_success">#7FD99A</color>
+    <color name="tm_success_container">#17381F</color>
+    <color name="tm_on_success_container">#C9F2D5</color>
+
+    <color name="tm_danger">#FFB4AB</color>
+    <color name="tm_danger_container">#4D1F1B</color>
+    <color name="tm_on_danger_container">#FFDAD6</color>
+
+    <color name="tm_warn">#FFCC80</color>
+    <color name="tm_warn_container">#45330F</color>
+    <color name="tm_on_warn_container">#FFE2B0</color>
+
+    <color name="tm_disabled_bg">#2B2A3D</color>
+    <color name="tm_disabled_fg">#6E6C88</color>
+    <color name="tm_track">#33324A</color>
+
+    <color name="tm_ripple_on_primary">#33000000</color>
+    <color name="tm_ripple_primary">#1F9E98FF</color>
+</resources>
